@@ -1,7 +1,9 @@
 {
- "updated": "2026-12-03T22:05:06.680Z",
+ "updated": "2026-12-04T11:31:07.853Z",
  "note": "fit: Yes = unarmed/patrol, not aviation, no experience-minimum text found, open solicitation, no certified-firm set-aside; Watch = market research/presolicitation (not biddable yet); Check = could not confirm",
- "new_today": [],
+ "new_today": [
+  "ramp-233366"
+ ],
  "bids": [
   {
    "id": "og-pasadena-321560",
@@ -18,6 +20,22 @@
    "url": "https://procurement.opengov.com/portal/pasadena/projects/321560",
    "source": "OpenGov: City of Pasadena",
    "first_seen": "2026-11-12"
+  },
+  {
+   "id": "ramp-233366",
+   "fit": "Check",
+   "fitWhy": "no description text, armed/unarmed not stated",
+   "noticeType": "None",
+   "setAsideType": "See notice",
+   "arms": "Unspecified",
+   "title": "DPR-SECURITYESPERANZAHILLS-2026 - SECURITY SERVICES AT ESPERANZA HILLS REGIONAL PARK - Closing: 1/26/2027 2:00 PM",
+   "agency": "City of Los Angeles",
+   "county": "Los Angeles",
+   "city": "Los Angeles",
+   "deadline": "2027-01-26T22:00:00.000Z",
+   "url": "https://www.rampla.org/s/opportunity-details?id=006Ql00000pSuLFIA0",
+   "source": "City of LA (RAMP)",
+   "first_seen": "2026-12-04"
   }
  ]
 }
