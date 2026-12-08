@@ -1,24 +1,8 @@
 {
- "updated": "2026-12-07T04:12:45.135Z",
+ "updated": "2026-12-08T02:59:16.220Z",
  "note": "fit: Yes = unarmed/patrol, not aviation, no experience-minimum text found, open solicitation, no certified-firm set-aside; Watch = market research/presolicitation (not biddable yet); Check = could not confirm",
  "new_today": [],
  "bids": [
-  {
-   "id": "og-pasadena-321560",
-   "fit": "Yes",
-   "fitWhy": "",
-   "noticeType": "Request for Proposals (Competitive Selection PMC 4.08.047)",
-   "setAsideType": "See notice",
-   "arms": "Unarmed",
-   "title": "Caltrans Real Properties: Security Services",
-   "agency": "City of Pasadena",
-   "county": "Los Angeles",
-   "city": "Pasadena",
-   "deadline": "2026-12-07T22:00:00.000Z",
-   "url": "https://procurement.opengov.com/portal/pasadena/projects/321560",
-   "source": "OpenGov: City of Pasadena",
-   "first_seen": "2026-11-12"
-  },
   {
    "id": "ramp-233366",
    "fit": "Check",
