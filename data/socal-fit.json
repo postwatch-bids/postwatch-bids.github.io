@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-10T11:15:20.165Z",
+ "updated": "2026-12-11T06:37:06.812Z",
  "note": "fit: Yes = unarmed/patrol, not aviation, no experience-minimum text found, open solicitation, no certified-firm set-aside; Watch = market research/presolicitation (not biddable yet); Check = could not confirm",
- "new_today": [],
+ "new_today": [
+  "0926cf1a70b94f04b3f3afc84270c4a4"
+ ],
  "bids": [
+  {
+   "id": "0926cf1a70b94f04b3f3afc84270c4a4",
+   "fit": "Yes",
+   "fitWhy": "",
+   "noticeType": "Combined Synopsis/Solicitation",
+   "setAsideType": "Total Small Business",
+   "arms": "Unarmed",
+   "title": "Security Watchstanders in Anacortes, WA",
+   "agency": "COMMERCE, DEPARTMENT OF",
+   "county": "Los Angeles",
+   "city": "",
+   "deadline": "2026-12-18T00:00:00.000Z",
+   "url": "https://sam.gov/workspace/contract/opp/0926cf1a70b94f04b3f3afc84270c4a4/view",
+   "source": "SAM.gov",
+   "first_seen": "2026-12-10"
+  },
   {
    "id": "ramp-233366",
    "fit": "Check",
